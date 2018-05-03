@@ -2,8 +2,8 @@
 
 ## Infrastructure
 
-[ ] Tests for registration
+* Tests for registration
 
 ## TinyURL
 
-[ ] Tests for enabled/disabled short URLs
+[] Tests for enabled/disabled short URLs
