@@ -6,4 +6,4 @@
 
 ## TinyURL
 
-[] Tests for enabled/disabled short URLs
+* Tests for enabled/disabled short URLs
